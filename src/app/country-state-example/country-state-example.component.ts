@@ -33,11 +33,13 @@ stateCompleteList=[{code:'MAH', name:'Maharastra',countrycode:'IN'},
   }
   
 
-  PopulateState(event: Event){    
-    const selectedCountryId = (event.target as HTMLSelectElement).value;    
+  PopulateState(event: Event){   
+    console.log(event) ;
+    const selectedCountryId = (event.target as HTMLSelectElement).value;  
+    console.log(selectedCountryId);  
     this.stateList=this.stateCompleteList.filter(x=>x.countrycode==selectedCountryId);
-    console.log(this.CountryStateForm.value.name);
-    console.log(this.stateList);
+    //console.log(this.CountryStateForm.value.name);
+    //console.log(this.stateList);
     
 
   
